@@ -1,0 +1,31 @@
+# Environment variables (contains API keys)
+.env
+*.env
+
+# Virtual environment
+projects-py/venv/
+projects-py/bin/
+projects-py/lib/
+projects-py/include/
+projects-py/pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Output files from scraping exercises
+*.txt
+!project_ideas.txt
+!CLAUDE.md
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
